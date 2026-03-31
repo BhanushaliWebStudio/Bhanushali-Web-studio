@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> Contact</title>
+</head> 
+<style>
+  body {
+        margin: 0;
+        padding: 0;
+        font-family: 'poppins' sans-serif;
+
+        /* Smooth soft background */
+        background: radial-gradient(circle at top, #ffffff,#e6f0ff);
+        color: #0f172a;
+        min-height: 100vh;
+    }
+    .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    padding: 10px 30px;
+}
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:20px;
+    border-radius:50%;
+    text-decoration:none;
+    font-size:20px;
+     
+    
+}
+.whatsapp image{
+    width: 50px;
+    height: 50px;
+}
+/* Logo + Name */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.logo h2 {
+    color: white;
+    font-size: 20px;
+}
+
+/* Menu */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00ffd5;
+}
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    .logo {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .logo h2 {
+        font-size: 16px;
+    }
+
+    nav {
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        margin-top: 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+        margin: 0;
+    }
+}
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer h3 {
+    font-size: 16px;
+    margin: 0;
+    font-weight: normal;
+}
+
+.contact-section {
+  padding: 60px 20px;
+  background-color: transparent;
+  text-align: center;
+  color: black;
+}
+
+.contact-section h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.contact-section p {
+  margin-bottom: 40px;
+  color: black;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 60px 20px;
+   
+    text-align: center;
+}
+
+/* Container */
+.contact-container {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Form Styling */
+form {
+  
+    padding: 25px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow:  white;
+}
+
+/* Labels */
+form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* Input & Textarea */
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    
+    color: black;
+    font-size: 14px;
+}
+
+/* Focus Effect */
+form input:focus,
+form textarea:focus {
+    border: 2px solid #38bdf8;
+    
+}
+
+/* Background: #1e293button */
+form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #38bdf8;
+    color: #000;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+form button:hover {
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+/* Contact Info */
+.contact-info {
+
+    padding: 25px;
+    border-radius: 15px;
+    width: 300px;
+}
+
+/* Heading */
+.contact-info h2 {
+    margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.whatsapp-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: #25D366;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+</style>
+<body>
+   <header class="navbar">
+    <div class="logo">
+        <img src="FullLogo.png" alt="logo">
+        <h2>Bhanushali Web Studio</h2>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="About us.html">About</a>
+        <a href="service.html">Services</a>
+        <a href="#">contact</a>
+        
+    </nav>
+</header>
+  <section class="contact-section">
+  <h1>Contact Us</h1>
+  <p>Let's build something amazing together 🚀</p>
+
+  <div class="contact-container">
+
+   <!-- modify this form HTML and place wherever you want your form -->
+<form
+  action="https://formspree.io/f/meepggjk"
+  method="POST">  <label>
+    Your email:
+    <input type="email" name="email">
+  </label>
+  <label>
+    Your message:
+    <textarea name="message"></textarea>
+  </label>
+  <!-- your other form fields go here -->
+  <button type="submit">Send</button>
+</form>
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h2>Get in Touch</h2>
+      <p>📧 Email: bhanushaliwebstudio@gmail.com</p>
+      <p>📍 Location: 58.divijay plot kanangar jamngar gujarat-361005</p>
+      <p>💻 Bhanushali Web Studio</p>
+      <p>✆ Mobile : +91 97240 40773  </p>
+
+      <a href="https://wa.me/919724040773" target="_blank" class="whatsapp-btn">
+        Chat on WhatsApp
+      </a>
+    </div>
+
+  </div>
+</section>
+<footer class="footer">
+    <h3>© 2026 Bhanushali Web Studio </h3>
+     <a class="whatsapp" href="https://wa.me/919724040773">💬</a>
+    </footer>
+</body>
+
+</html>

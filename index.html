@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home page</title>
+  <style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'poppins' sans-serif;
+
+        /* Smooth soft background */
+        background: radial-gradient(circle at top, #ffffff,#e6f0ff);
+        color: #0f172a;
+        min-height: 100vh;
+    }
+    
+    .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    padding: 10px 30px;
+}
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:20px;
+    border-radius:50%;
+    text-decoration:none;
+    font-size:20px;
+     
+    
+}
+.whatsapp image{
+    width: 50px;
+    height: 50px;
+}
+/* Logo + Name */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.logo h2 {
+    color: white;
+    font-size: 20px;
+}
+
+/* Menu */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00ffd5;
+}
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    .logo {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .logo h2 {
+        font-size: 16px;
+    }
+
+    nav {
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        margin-top: 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+        margin: 0;
+    }
+}
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer h3 {
+    font-size: 16px;
+    margin: 0;
+    font-weight: normal;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #ddd;
+  background-color: #1e1e1e;
+  padding: 15px;
+  border-left:4px solid #00ffd5 ;
+  border-radius: 10px;
+  font-family: "poppins" sans-serif;
+  text-align: center;
+}
+p :hover {
+  background-color: #2a2a2a;
+}
+h1 {
+    font-size: 36px;
+    text-align: center;
+    color: #111;
+    margin-top: 40px;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 1px;
+}
+
+/* Highlight effect */
+h1 span {
+    color: #00ffd5;
+}
+  </style>
+</head>
+<body>
+   
+
+  <header class="navbar">
+    <div class="logo">
+        <img src="FullLogo.png" alt="logo">
+        <h2>Bhanushali Web Studio</h2>
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="About us.html">About</a>
+        <a href="service.html">Services</a>
+        <a href="contact.html">contact</a>
+       
+    </nav>
+</header>
+<h1> Welcome to <span> Bhanushali web studio </span></h1>
+<p>
+  "Bhanushali Studio mein aapka hardik swagat hai. ✨
+Humein fakhr hai ki hum art aur technology ka ek behtareen sangam pesh karte hain.
+ Chahe wo music production ho, dubbing ho ya podcasting—hamara maqsad sirf ek hai:
+  Quality aur Perfection. Ek aisa mahaul jahan aapki creativity khul kar bahar aaye.
+   Aaiye, milkar kuch kamaal ka create karte hain
+</p>
+
+    <footer class="footer">
+    <h3>© 2026 Bhanushali Web Studio </h3>
+     <a class="whatsapp" href="https://wa.me/919724040773">💬</a>
+    </footer>
+</body>
+</html>

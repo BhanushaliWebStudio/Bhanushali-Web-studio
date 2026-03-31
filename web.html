@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web</title>
+</head>
+ <style>
+  body {
+        margin: 0;
+        padding: 0;
+        font-family: 'poppins' sans-serif;
+
+        /* Smooth soft background */
+        background: radial-gradient(circle at top, #ffffff,#e6f0ff);
+        color: #0f172a;
+        min-height: 100vh;
+    }
+   a {
+  text-decoration: none;
+  color: #38bdf8;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -4px;
+  background: #38bdf8;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #0ea5e9;
+}
+
+a:hover::after {
+  width: 100%;
+}
+
+
+.pricing h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: lightblue;
+  padding: 25px;
+  border-radius: 15px;
+  width: 260px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 28px;
+  margin: 10px 0;
+  color: #38bdf8;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.card ul li {
+  margin: 8px 0;
+}
+
+.card button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #38bdf8;
+  color: black;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #0ea5e9;
+}
+
+.popular {
+  border: 2px solid #38bdf8;
+}
+ </style>
+<body>
+  <section class="pricing">
+  <h2>Our Pricing</h2>
+  <div class="pricing-container">
+
+    <div class="card">
+      <h3>Basic Website</h3>
+      <p class="price">₹999</p>
+      <ul>
+        <li>4-5 Pages</li>
+        <li>Responsive Design</li>
+        <li>Contact Form</li>
+        <li>Basic Support</li>
+      </ul>
+      <button>Get Started</button>
+    </div>
+
+    <div class="card popular">
+      <h3>Standard Website</h3>
+      <p class="price">₹1,599</p>
+      <ul>
+        <li>5-8 Pages</li>
+        <li>Premium Design</li>
+        <li>WhatsApp Integration</li>
+        <li>Fast Loading</li>
+      </ul>
+      <button>Get Started</button>
+    </div>
+
+    <div class="card">
+      <h3>Custom Website</h3>
+      <p class="price">Contact</p>
+      <ul>
+        <li>Unlimited Pages</li>
+        <li>Custom Features</li>
+        <li>Login / Booking</li>
+        <li>Full Support</li>
+      </ul>
+      <button>Contact Us</button>
+    </div>
+    <a href="service.html">   GO Back to service</a>
+  </div>
+</section>
+</body>
+
+</html>
